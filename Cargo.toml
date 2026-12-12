@@ -1,0 +1,3 @@
+[workspace]
+members = ["fuzzer-core"]
+resolver = "2"

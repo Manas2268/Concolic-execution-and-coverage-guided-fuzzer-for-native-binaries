@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "concolic-engine"
+version = "0.1.0"
+description = "Concolic execution tools for the local synthetic QA targets"
+requires-python = ">=3.10"
+dependencies = [
+    "angr>=9.2",
+    "z3-solver>=4.12",
+]
+
+[tool.setuptools]
+packages = ["concolic_engine"]
